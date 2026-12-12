@@ -2,7 +2,7 @@
   <img src="../docs/field-banner.svg" alt="Dispersal Wolves — defensive utilities for Linux hosts" width="100%">
 </p>
 
-Dispersal Wolves maintains ten defensive utilities for Linux hosts. The tools inspect system state, record changes and prepare reviewable configuration without requiring a shared control plane.
+Dispersal Wolves maintains ten defensive utilities for Linux hosts. The tools inspect system state, record changes and prepare reviewable configuration without requiring a shared control plane. Pack Sentinel, an optional local server, can collect their findings in one place.
 
 ## Repository index
 
@@ -18,6 +18,7 @@ Dispersal Wolves maintains ten defensive utilities for Linux hosts. The tools in
 | [**Firewall Kit**](https://github.com/dispersal-wolves/firewall-kit) | Renders firewall rules for review before installation. |
 | [**Log Howl**](https://github.com/dispersal-wolves/log-howl) | Matches meaningful log events and sends notifications. |
 | [**Safe Share**](https://github.com/dispersal-wolves/safe-share) | Opens a temporary route to one selected file. |
+| [**Pack Sentinel**](https://github.com/dispersal-wolves/pack-sentinel) | Collects findings from the other tools on one host, correlates them into incidents, and shows them in a local dashboard. |
 
 ## Operational boundaries
 
